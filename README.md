@@ -191,6 +191,10 @@ john zip.hashes` ou `fcrackzip -u -D -p /usr/share/wordlists/rockyou.txt secret_
   
 - Table ARP
 
+- TCPDUMP
+  	- Ne pas capturer le DNS --> `tcpdump -nn not port 53`
+  	- Seulement le HTTP --> `tcpdump -A port 80`
+
 ### Actif 
 
 - Depuis une machine Windows : 
