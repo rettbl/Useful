@@ -195,6 +195,9 @@ john zip.hashes` ou `fcrackzip -u -D -p /usr/share/wordlists/rockyou.txt secret_
   	- Ne pas capturer le DNS --> `tcpdump -nn not port 53`
   	- Seulement le HTTP --> `tcpdump -A port 80`
 
+- TSHARK
+	- Récupérer les POST HTTP : `tshark -i wlan3 -Y "http.request.method == POST" -T fields -e ip.src -e http.request.uri -e http.file_data`
+
 ### Actif 
 
 - Depuis une machine Windows : 
