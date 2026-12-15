@@ -20,7 +20,7 @@
 
 - Retirer l'historique --> `unset HISTFILE`
 
-## PAYLOAD
+## Tradecraft 
 
 - Détecter les parties malveillantes d'un fichier --> https://github.com/rasta-mouse/ThreatCheck
 
