@@ -20,6 +20,10 @@
 
 - Retirer l'historique --> `unset HISTFILE`
 
+## PAYLOAD
+
+- Détecter les parties malveillantes d'un fichier --> https://github.com/rasta-mouse/ThreatCheck
+
 ## Ressources
 - https://xbz0n.sh/blog/living-off-the-land-windows --> Binaires légitimes Windows
 - https://redteam.guide/ --> Dictionnaire red team
