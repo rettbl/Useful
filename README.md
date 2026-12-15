@@ -507,9 +507,10 @@ Get-ADObject -Filter * -Properties nTSecurityDescriptor | ForEach-Object {
 - Kon Boot --> Supprime le mot de passe à la volée
 - [APKLeaks](https://github.com/dwisiswant0/apkleaks) --> Projet qui scanne une application Android
 - [MagicNumbers](https://gist.github.com/leommoore/f9e57ba2aa4bf197ebc5)
+
 - Dump de Ram VirtualBox --> https://www.ired.team/miscellaneous-reversing-forensics/dump-virtual-box-memory
 	- `VBoxManage.exe debugvm "memento" dumpvmcore --filename C:\Users\mletot\Desktop\dump.raw`
- - Problème Virtualbox Kali --> https://forum.ubuntu-fr.org/viewtopic.php?id=2053356
+ - Export machine Virtualbox : `PS C:\Program Files\Oracle\VirtualBox> .\VBoxManage.exe export "Debian13-work - NGROK" -o E:\cook.ova`
 
  - Réseau :
    	- [NetworkMinor](https://www.netresec.com/?page=NetworkMiner)
