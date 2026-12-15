@@ -23,6 +23,7 @@
 ## Tradecraft 
 
 - Détecter les parties malveillantes d'un fichier --> https://github.com/rasta-mouse/ThreatCheck
+- Obfuscation Powershell --> https://github.com/danielbohannon/Invoke-Obfuscation
 
 ## Ressources
 - https://xbz0n.sh/blog/living-off-the-land-windows --> Binaires légitimes Windows
